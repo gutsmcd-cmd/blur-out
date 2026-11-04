@@ -9,8 +9,8 @@ export default defineConfig({
       includeAssets: ['icons/*.png', 'share-target-sw.js'],
       manifest: {
         id: '/mosaic-ippatsu/',
-        name: 'モザイク一発',
-        short_name: 'モザイク',
+        name: 'Blur Out',
+        short_name: 'Blur Out',
         description: '写真の一部をモザイク・ぼかし。端末内だけで処理。無料・広告なし・ログイン不要。',
         lang: 'ja',
         theme_color: '#17131F',
