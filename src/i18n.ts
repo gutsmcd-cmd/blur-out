@@ -5,7 +5,7 @@ const LANG_KEY = 'mosaic-ippatsu-lang';
 export function getLang(): Lang {
   const v = localStorage.getItem(LANG_KEY);
   if (v === 'en' || v === 'ja') return v;
-  return 'ja';
+  return 'en';
 }
 
 export function setLang(lang: Lang): void {
