@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png', 'share-target-sw.js'],
       manifest: {
-        id: '/mosaic-ippatsu/',
+        id: '/blur-out/',
         name: 'Blur Out',
         short_name: 'Blur Out',
         description: 'Blur or pixelate part of a photo. Processed on your device only. Free, no ads, no login.',

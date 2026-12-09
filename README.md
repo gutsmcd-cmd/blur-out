@@ -1,4 +1,4 @@
-# モザイク一発（mosaic-ippatsu）
+# モザイク一発（blur-out）
 
 写真の顔・名前・住所・ナンバーなどを、指でなぞってモザイク／ぼかし／塗りつぶしで隠す PWA。処理はすべてブラウザの Canvas 上で行い、画像は端末から出ません。
 
@@ -29,7 +29,7 @@ npm run preview   # 本番ビルドのプレビュー
 
 ## デプロイ
 
-GitHub Pages：`.github/workflows/pages.yml`（npm ci → build → `dist` をアップロード → deploy-pages）。`base: './'` なのでサブパス（`/mosaic-ippatsu/`）でも動きます。
+GitHub Pages：`.github/workflows/pages.yml`（npm ci → build → `dist` をアップロード → deploy-pages）。`base: './'` なのでサブパス（`/blur-out/`）でも動きます。
 
 ## プライバシー
 
